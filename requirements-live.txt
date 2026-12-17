@@ -1,0 +1,6 @@
+# Suggested baseline for Python 3.10 on Linux x86_64.
+numpy==1.26.4
+opencv-python==4.11.0.86
+norfair==2.3.0
+ultralytics==8.4.211
+pyrealsense2==2.56.5.9235
